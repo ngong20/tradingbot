@@ -1,0 +1,39 @@
+🚀 CryptoAI Trading Bot - Port Information
+==========================================
+
+📊 API Server: http://localhost:8000
+   - Main API endpoint
+   - Interactive docs: http://localhost:8000/docs
+   - Health check: http://localhost:8000/health
+   - Status: http://localhost:8000/status
+
+📈 Dashboard: http://localhost:8501
+   - Streamlit web interface
+   - Real-time trading dashboard
+   - Strategy management
+   - Performance monitoring
+
+🔗 API Documentation: http://localhost:8000/docs
+   - Interactive API explorer
+   - Test endpoints directly
+   - View all available routes
+
+🚀 How to Start:
+================
+
+1. Start the API server:
+   python simple_bot.py
+
+2. Start the dashboard (in new terminal):
+   streamlit run simple_dashboard.py
+
+3. Open your browser:
+   - API: http://localhost:8000
+   - Dashboard: http://localhost:8501
+
+📱 Quick Access:
+- API Status: http://localhost:8000/status
+- Trading Data: http://localhost:8000/trades
+- Strategies: http://localhost:8000/strategies
+
+🤖 Your AI Trading Bot is ready!
